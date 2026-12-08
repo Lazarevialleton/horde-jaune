@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <title>Horde Jaune | La passion en jaune et noir</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #101010;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      padding: 22px;
+      background: #080808;
+      border-bottom: 3px solid #f5d329;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      color: #f5d329;
+      font-size: 25px;
+      font-weight: 900;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+      font-weight: bold;
+    }
+
+    .hero {
+      min-height: 480px;
+      padding: 90px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background:
+        linear-gradient(#000b, #000d),
+        repeating-linear-gradient(
+          135deg,
+          #242424 0px,
+          #242424 20px,
+          #171717 20px,
+          #171717 40px
+        );
+    }
+
+    .hero h1 {
+      font-size: clamp(45px, 9vw, 85px);
+      color: #f5d329;
+      font-weight: 900;
+      letter-spacing: 5px;
+    }
+
+    .hero h2 {
+      margin-top: 15px;
+      font-size: 23px;
+      letter-spacing: 3px;
+    }
+
+    .hero p {
+      margin-top: 22px;
+      color: #cccccc;
+      max-width: 550px;
+      line-height: 1.7;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 15px 25px;
+      background: #f5d329;
+      color: #111;
+      text-decoration: none;
+      font-weight: 900;
+      border-radius: 5px;
+    }
+
+    section {
+      padding: 65px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section h2 {
+      color: #f5d329;
+      font-size: 32px;
+      margin-bottom: 25px;
+      text-align: center;
+    }
+
+    .about {
+      text-align: center;
+      color: #cccccc;
+      line-height: 1.8;
+      max-width: 750px;
+      margin: auto;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .photo {
+      min-height: 190px;
+      background: #242424;
+      border: 1px solid #f5d329;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+      color: #f5d329;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .instagram {
+      text-align: center;
+      background: #191919;
+      border-top: 1px solid #333;
+      border-bottom: 1px solid #333;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #888;
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        justify-content: center;
+      }
+
+      nav a {
+        margin: 0 7px;
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">HORDE JAUNE</div>
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#histoire">Présentation</a>
+      <a href="#galerie">Galerie</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero" id="accueil">
+      <h1>HORDE JAUNE</h1>
+      <h2>JAUNE ET NOIR</h2>
+      <p>
+        Un espace dédié à la passion des supporters,
+        aux souvenirs et aux couleurs de la Horde Jaune.
+      </p>
+      <a class="button" href="https://www.instagram.com/hordejaune24/">
+        DÉCOUVRIR INSTAGRAM
+      </a>
+    </div>
+
+    <section id="histoire">
+      <h2>NOTRE UNIVERS</h2>
+      <p class="about">
+        Bienvenue sur l'espace de présentation de la Horde Jaune.
+        Retrouvez ici des images, des souvenirs et des moments
+        autour de la passion des supporters.
+      </p>
+    </section>
+
+    <section id="galerie">
+      <h2>GALERIE</h2>
+      <div class="gallery">
+        <div class="photo">JAUNE ET NOIR</div>
+        <div class="photo">NOS SUPPORTERS</div>
+        <div class="photo">NOS COULEURS</div>
+        <div class="photo">NOS SOUVENIRS</div>
+      </div>
+    </section>
+
+    <section class="instagram">
+      <h2>RETROUVEZ-NOUS</h2>
+      <p>Suivez le compte Instagram de la Horde Jaune.</p>
+      <a class="button"
+         href="https://www.instagram.com/hordejaune24/">
+        @HORDEJAUNE24
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    HORDE JAUNE — SITE DE PRÉSENTATION
+  </footer>
+
+</body>
+</html>
